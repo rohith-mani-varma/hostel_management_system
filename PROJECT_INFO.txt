@@ -1,0 +1,37 @@
+CampusResidence Pro - Student Accommodation Management System
+
+This project is a web-based application built using Python and Streamlit for managing student housing and accommodation. The system provides a comprehensive solution for universities and educational institutions to handle student residence management efficiently.
+
+Key Features:
+- Student resident registration and management
+- Room allocation and tracking
+- Visitor management system
+- Payment tracking and billing
+- Maintenance request handling
+- Room booking system
+- Dashboard with analytics
+
+Technical Details:
+- Frontend: Streamlit web framework
+- Backend: Python with MySQL database
+- Database: MySQL with comprehensive schema
+- Data Processing: Pandas for data manipulation
+
+The system was developed to replace traditional paper-based processes with a modern digital solution that improves efficiency and provides better data management capabilities.
+
+Files Structure:
+- campus_residence_app.py: Main application file
+- residence_database.py: Database operations
+- resident_creator.py: Student registration forms
+- data_viewer.py: Data display functionality
+- resident_updater.py: Update operations
+- data_remover.py: Delete operations
+- database_schema.sql: Database schema
+
+To run the application:
+1. Install required packages: pip install -r requirements.txt
+2. Set up MySQL database using the provided schema
+3. Configure database connection in residence_database.py
+4. Run: python run_campus_residence.py
+
+The application will be available at http://localhost:8501
